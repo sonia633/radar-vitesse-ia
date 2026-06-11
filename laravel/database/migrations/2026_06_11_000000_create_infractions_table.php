@@ -1,0 +1,27 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('infractions', function (Blueprint $table) {
+            $table->id();
+            $table->string('id_vehicule');           // identifiant de tracking (ByteTrack)
+            $table->float('vitesse');                 // km/h estimés
+            $table->string('zone');                   // ex : "Approche Nord"
+            $table->string('image_path')->nullable(); // chemin du JPEG capturé (storage/public)
+            $table->timestamps();                     // created_at / updated_at
+
+            $table->index(['zone', 'created_at']);
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('infractions');
+    }
+};

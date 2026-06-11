@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+*.pt                      # modèles YOLO téléchargés (yolov8n.pt, etc.)
+
+# --- Images capturées par le radar (générées au runtime) ---
+standalone/storage/
+*.jpg
+*.jpeg
+*.png
+!docs/**/*.png            # garder d'éventuelles captures de doc
+
+# --- Laravel (si tu montes le vrai projet) ---
+laravel/vendor/
+laravel/node_modules/
+laravel/.env
+laravel/storage/*.key
+laravel/public/storage
+
+# --- Divers ---
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+_dbcheck.php
