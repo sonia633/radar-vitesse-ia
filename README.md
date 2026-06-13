@@ -1,5 +1,17 @@
 # 🚦 Traffic Intersection Intelligence System
 
+<!-- run-site -->
+## ▶️ Voir le site (en local)
+
+```bash
+php -S 0.0.0.0:8000 -t standalone
+# Radar IA (optionnel) : cd ai_vision && uvicorn traffic_radar:app --port 8001
+```
+
+Puis ouvrir dans le navigateur : **http://localhost:8000/login.php**
+
+> Connexion : admin / admin123
+
 <!-- doc-pdf -->
 ## 📄 Explication du code
 
