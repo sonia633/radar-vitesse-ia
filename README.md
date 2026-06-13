@@ -1,5 +1,10 @@
 # 🚦 Traffic Intersection Intelligence System
 
+<!-- doc-pdf -->
+## 📄 Explication du code
+
+📥 **[Télécharger le PDF d'explication du code](EXPLICATION-CODE.pdf)** — architecture, fichiers principaux, API et démarrage, expliqués pas à pas.
+
 Couplage **Python (FastAPI + YOLO/ByteTrack)** ↔ **Laravel (API + Dashboard MySQL)**
 pour la détection d'excès de vitesse sur intersection / rond-point.
 
